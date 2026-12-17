@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Usman | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#top" class="logo">Muhammad Usman</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="darkModeBtn" class="btn-small" type="button">Dark Mode</button>
+    </div>
+  </nav>
+
+  <!-- Hero / Header Section -->
+  <header id="top" class="hero">
+    <div class="container">
+      <h1>Muhammad Usman</h1>
+      <p class="subtitle">
+        Software Engineering Undergraduate (5th Semester) | STEM Educator | Graphic Designer | Competitive Debater
+      </p>
+      <p class="meta-line">
+        Taxila / Rawalpindi, Pakistan &bull; Pen Name: Cyphen
+      </p>
+      <div class="hero-links">
+        <a href="mailto:sirusman2k6@gmail.com" class="btn">Email Me</a>
+        <a href="https://github.com/CyphenPrime" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+        <a href="#projects" class="btn btn-outline">View Projects</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- About / Professional Summary -->
+    <section id="about" class="section">
+      <h2>Professional Summary</h2>
+      <div class="card">
+        <p>
+          Results-driven 5th-semester Software Engineering student at the
+          <strong>University of Engineering and Technology (UET) Taxila</strong> (24-SE batch, 3.49 / 4.00 CGPA)
+          with a pragmatic, minimalist engineering approach and strong foundations in formal methods,
+          relational databases, Java/JavaFX development, Python, and cross-platform web/mobile architecture.
+        </p>
+        <p>
+          Combines technical problem-solving with proven leadership as
+          <strong>Director of British Parliamentary Debates</strong> at the Quaid-e-Azam Debating Society (QDS)
+          and <strong>Assistant Director of Graphics Designing</strong> at UET Media Club (UMC).
+          Experienced STEM educator and coding mentor at <strong>Junior Coderz</strong>, fluent in English, Urdu, and Punjabi.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+
+      <div class="card">
+        <div class="row-between">
+          <h3>Bachelor of Science in Software Engineering (BSSE)</h3>
+          <span class="date">Expected 2028 (24-SE Batch)</span>
+        </div>
+        <p class="sub-info">
+          University of Engineering and Technology (UET), Taxila &bull; Current Standing: 5th Semester (Started Sept 2026) &bull; CGPA: 3.49 / 4.00
+        </p>
+        <p>
+          <strong>Relevant Coursework &amp; Focus Areas:</strong> Formal Methods &amp; Abstract Machine Notation (Atelier B),
+          Relational Database Systems (PostgreSQL), Java/JavaFX Desktop Development, Web Engineering (React / Vite),
+          Software Design-by-Contract, UML Modeling, and Artificial Intelligence (Hidden Markov Models).
+        </p>
+        <p>
+          <strong>Campus Involvement:</strong> Active campus leader within the Software Engineering Department;
+          co-hosted the departmental welcome party for the 25-session SE juniors and designed promotional branding for major departmental tech events.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h3>FSc (Intermediate) &amp; Matriculation</h3>
+          <span class="date">Completed</span>
+        </div>
+        <p>
+          Completed Higher Secondary School Certificate (FSc) and Secondary School Certificate (Matriculation),
+          building strong foundations in mathematics, science, and analytical problem solving.
+        </p>
+      </div>
+    </section>
+
+    <!-- Technical Skills & Tools -->
+    <section id="skills" class="section">
+      <h2>Technical Skills &amp; Tools</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Programming &amp; Web</h3>
+          <p>
+            Java, JavaFX, Java Swing, Python, C, C++, React, Vite, JavaScript, HTML/CSS, Tailwind CSS,
+            Flutter (Scoping / Cross-Platform), WordPress Block Editor, Scratch
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Databases &amp; Formal Methods</h3>
+          <p>
+            PostgreSQL, pgAdmin4, SQL (Migrated from Oracle 19c),
+            Classical B Abstract Machine Notation (AMN), Design-by-Contract, UML Modeling
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>IDEs &amp; Engineering Tools</h3>
+          <p>
+            IntelliJ IDEA, Visual Studio Code, Google Colab, Atelier B,
+            StarUML, Dia, Git / GitHub Codespaces, Obsidian (Structured Documentation)
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Design, Media &amp; Languages</h3>
+          <p>
+            Canva, DaVinci Resolve (Video Editing), Graphic Design, Typography &amp; Poster Design,
+            Acrylic Painting &amp; Hand-Drawing
+          </p>
+          <p><strong>Languages:</strong> English, Urdu, Punjabi</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2>Software Engineering &amp; Technical Projects</h2>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="formal-db">Formal Methods &amp; DB</button>
+        <button class="filter-btn" type="button" data-filter="java">Java</button>
+        <button class="filter-btn" type="button" data-filter="web-mobile">Web &amp; Mobile</button>
+      </div>
+
+      <div class="grid-2" id="projectList">
+        <div class="card project-card" data-category="formal-db">
+          <div class="row-between">
+            <h3>Blood Oximeter Alarm System</h3>
+            <span class="date">Nov 2026 – Present</span>
+          </div>
+          <p class="tech">Atelier B &bull; Classical B AMN &bull; Partner: Ummar Tabbish (24-SE-48)</p>
+          <p>
+            Developing a formal specification and verification model for a safety-critical Blood Oximeter Alarm System
+            using Atelier B and Classical B Abstract Machine Notation to ensure mathematical correctness of alarm thresholds and state transitions.
+          </p>
+        </div>
+
+        <div class="card project-card" data-category="web-mobile">
+          <div class="row-between">
+            <h3>Cross-Platform Flutter Business Application</h3>
+            <span class="date">Dec 2026 – Present</span>
+          </div>
+          <p class="tech">Flutter (Web &amp; Mobile) &bull; Cloud Deployment &amp; Database Architecture</p>
+          <p>
+            Scoping client discovery requirements, relational/cloud database storage architecture,
+            and cloud deployment options (AWS, Netlify, Azure) for a unified web and mobile business application.
+          </p>
+        </div>
+
+        <div class="card project-card" data-category="java">
+          <div class="row-between">
+            <h3>Smart Car Parking System</h3>
+            <span class="date">Oct 2026</span>
+          </div>
+          <p class="tech">Java Swing &bull; Formal Design-by-Contract</p>
+          <p>
+            Completed a full formal Design-by-Contract specification and implemented an interactive Java Swing desktop application
+            modeling automated parking slot allocation and state validation.
+          </p>
+        </div>
+
+        <div class="card project-card" data-category="formal-db">
+          <div class="row-between">
+            <h3>OmniGame (Video Game Backlog Manager)</h3>
+            <span class="date">Apr 2026 – Jun 2026</span>
+          </div>
+          <p class="tech">PostgreSQL &bull; pgAdmin4 &bull; Relational Database Design</p>
+          <p>
+            Designed and implemented a multi-user relational database system featuring user authentication,
+            game sales status tracking, and completion logs. Analyzed stakeholder feature requests from peers
+            (Talha, Minam, Mutahar, Haris) to define schema requirements.
+          </p>
+        </div>
+
+        <div class="card project-card" data-category="java">
+          <div class="row-between">
+            <h3>Islamic Inheritance Distribution Calculator (com.faraid)</h3>
+            <span class="date">May 2026</span>
+          </div>
+          <p class="tech">JavaFX &bull; Rule-Engine Architecture</p>
+          <p>
+            Engineered a JavaFX desktop application powered by a custom rule engine to accurately compute
+            Islamic inheritance (Faraid) share distributions based on family relationships.
+          </p>
+        </div>
+
+        <div class="card project-card" data-category="web-mobile">
+          <div class="row-between">
+            <h3>Web Engineering Usability Analysis &amp; React Student Form</h3>
+            <span class="date">Sep 2026 – Nov 2026</span>
+          </div>
+          <p class="tech">React &bull; Vite &bull; Git &bull; Collaborator: Abdullah Khan (24-SE-76)</p>
+          <p>
+            Conducted usability analysis assignments and built/debugged a React + Vite data-fetching and
+            form-validation application (<code>StudentForm.jsx</code>) using Git workflows.
+          </p>
+        </div>
+      </div>
+
+      <p class="more-link">
+        More repositories available on GitHub:
+        <a href="https://github.com/CyphenPrime" target="_blank" rel="noopener noreferrer">github.com/CyphenPrime</a>
+      </p>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="section">
+      <h2>Professional Experience</h2>
+
+      <div class="card">
+        <div class="row-between">
+          <h3>STEM Engineer &amp; Coding Educator (Part-Time)</h3>
+          <span class="date">Oct 2025 – Present</span>
+        </div>
+        <p class="sub-info">Junior Coderz</p>
+        <ul>
+          <li>
+            Teach children programming, algorithmic thinking, game design, and introductory AI/ML concepts using
+            Python, Scratch, Machine Learning for Kids, and WordPress.
+          </li>
+          <li>
+            Guide hands-on student projects including a multi-role Python Mall Inventory System (12-year-old student),
+            interactive Scratch/coding games with animations and collectibles (9-year-old student Isaac),
+            and a comedy TV show WordPress site concept ("Episode Town" with Laiba).
+          </li>
+          <li>
+            Apply a structured, encouraging "sandwich" feedback methodology pairing specific praise with actionable next-step improvements.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h3>Outbound Appointment Setter</h3>
+          <span class="date">Oct 2025 (Previous)</span>
+        </div>
+        <p class="sub-info">Callstorm &bull; Flexible Schedule (6 Days/Week)</p>
+        <ul>
+          <li>
+            Managed outbound appointment-setting campaigns for external client accounts (Booksmart and AIL),
+            strengthening persuasive communication and objection-handling skills.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Leadership, Societies & Creative Portfolio -->
+    <section id="leadership" class="section">
+      <h2>Leadership, Societies &amp; Creative Portfolio</h2>
+
+      <div class="card">
+        <div class="row-between">
+          <h3>Director of British Parliamentary Debates</h3>
+          <span class="date">2026 – 2027 Tenure</span>
+        </div>
+        <p class="sub-info">
+          Quaid-e-Azam Debating Society (QDS), UET Taxila (Previously Deputy Director 2025, General Member 2024)
+        </p>
+        <ul>
+          <li>Design and lead BP debate training workshops, open campus mock rounds, and standardized rule/terminology guides for university debaters.</li>
+          <li>Organized and hosted the 3-day "Vive La Libert&eacute; 2026" (VLL '26) British Parliamentary tournament (Sep 2026), coordinating 30 concurrent Google Meet rooms and participant rosters.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h3>Assistant Director of Graphics Designing &amp; Video Editor</h3>
+          <span class="date">2025 – Present</span>
+        </div>
+        <p class="sub-info">UET Media Club (UMC), UET Taxila</p>
+        <ul>
+          <li>Produce event posters, certificates, social media grid carousels, and minimalist visual graphics using Canva, and edit event/promotional videos in DaVinci Resolve.</li>
+          <li>Designed promotional event posters for "HACK DAY UETT" (Dec 2026) featuring MLH, GDSC, MLSA, Cheezious, and Gemini branding, as well as certificates for the "Independence Day with AI Challenge" (Aug 2026).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <h3>Competitive Public Speaking &amp; Hosting</h3>
+          <span class="date">2025 – Present</span>
+        </div>
+        <p class="sub-info">University &amp; National Circuit</p>
+        <ul>
+          <li>Compete in and adjudicate British Parliamentary (BP) and Asian Parliamentary debates, as well as English and Urdu declamations.</li>
+          <li>Delivered the competitive English declamation "When Silence Becomes Complicity" (Oct 2026) and hosted UET Taxila's 14th August Independence Day ceremony (Aug 2026) and the 25-session SE Departmental Welcome Party (May 2026).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Creative Writing, Hobbies & Additional Profile -->
+    <section id="hobbies" class="section">
+      <h2>Creative Writing, Hobbies &amp; Interests</h2>
+      <div class="card">
+        <p>
+          <strong>Writing &amp; Art:</strong> Writes English poetry under the pen name "Cyphen," exploring philosophical and literary themes such as grief and Sisyphus; created an 18-page handmade illustrated booklet for a friend (Sep 2026).
+        </p>
+        <p>
+          <strong>Creative Hobbies:</strong> Enjoys hand-drawing, acrylic painting on craft boxes, embroidery-style artwork, and experimenting with home lacto-fermentation (cucumber/vegetable pickles and wild ginger bug sodas).
+        </p>
+        <p>
+          <strong>Interests &amp; Media:</strong> Avid reader of classical literature (Jane Austen, Charles Dickens, Dostoevsky, Mary Shelley, Virginia Woolf) and manga; inspired by Studio Ghibli, Akira, Dragon Ball Z, and The Truman Show; plays Valorant, League of Legends, osu!, and Roblox.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>Contact Me</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Get in Touch</h3>
+          <p><strong>Location:</strong> Taxila / Rawalpindi, Pakistan</p>
+          <p><strong>Email:</strong> <a href="mailto:sirusman2k6@gmail.com">sirusman2k6@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:03015380040">0301-5380040</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/CyphenPrime" target="_blank" rel="noopener noreferrer">github.com/CyphenPrime</a></p>
+          <p><strong>Pen Name:</strong> Cyphen</p>
+        </div>
+
+        <form id="contactForm" class="card">
+          <h3>Send a Message</h3>
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+          <p id="formMessage" class="form-msg"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Muhammad Usman (Cyphen). Made with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
